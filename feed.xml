@@ -12,7 +12,7 @@
     <UsersNumber>3 - 5</UsersNumber>
     <Capacity>800</Capacity>
     <CountryExpedition>Россия</CountryExpedition>
-    <ListingFee>Package</ListingFee>
+    <ListingFee>PackageBBL</ListingFee>
     <AdStatus>Free</AdStatus>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <InternetCalls>Да</InternetCalls>
@@ -64,7 +64,7 @@
     <UsersNumber>3 - 5</UsersNumber>
     <Capacity>800</Capacity>
     <CountryExpedition>Россия</CountryExpedition>
-    <ListingFee>Package</ListingFee>
+    <ListingFee>PackageBBL</ListingFee>
     <AdStatus>Free</AdStatus>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <InternetCalls>Да</InternetCalls>
@@ -114,7 +114,7 @@
     <UsersNumber>3 - 5</UsersNumber>
     <Capacity>800</Capacity>
     <CountryExpedition>Россия</CountryExpedition>
-    <ListingFee>Package</ListingFee>
+    <ListingFee>PackageBBL</ListingFee>
     <AdStatus>Free</AdStatus>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <InternetCalls>Да</InternetCalls>
@@ -166,7 +166,7 @@
     <UsersNumber>3 - 5</UsersNumber>
     <Capacity>800</Capacity>
     <CountryExpedition>Россия</CountryExpedition>
-    <ListingFee>Package</ListingFee>
+    <ListingFee>PackageBBL</ListingFee>
     <AdStatus>Free</AdStatus>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <InternetCalls>Да</InternetCalls>
@@ -216,7 +216,7 @@
     <UsersNumber>3 - 5</UsersNumber>
     <Capacity>800</Capacity>
     <CountryExpedition>Россия</CountryExpedition>
-    <ListingFee>Package</ListingFee>
+    <ListingFee>PackageBBL</ListingFee>
     <AdStatus>Free</AdStatus>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <InternetCalls>Да</InternetCalls>
@@ -268,7 +268,7 @@
     <UsersNumber>3 - 5</UsersNumber>
     <Capacity>800</Capacity>
     <CountryExpedition>Россия</CountryExpedition>
-    <ListingFee>Package</ListingFee>
+    <ListingFee>PackageBBL</ListingFee>
     <AdStatus>Free</AdStatus>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <InternetCalls>Да</InternetCalls>
@@ -318,7 +318,7 @@
     <UsersNumber>3 - 5</UsersNumber>
     <Capacity>800</Capacity>
     <CountryExpedition>Россия</CountryExpedition>
-    <ListingFee>Package</ListingFee>
+    <ListingFee>PackageBBL</ListingFee>
     <AdStatus>Free</AdStatus>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <InternetCalls>Да</InternetCalls>
